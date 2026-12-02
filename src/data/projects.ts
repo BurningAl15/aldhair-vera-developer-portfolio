@@ -415,7 +415,7 @@ export const projects: Project[] = [
     kind: "mobile",
     name: "Nox Notes",
     category: { es: "Notas y escritura · React Native", en: "Notes & writing · React Native" },
-    status: { es: "Android disponible · iOS en revisión", en: "Available on Android · iOS in review" },
+    status: { es: "Disponible en iOS y Android", en: "Available on iOS and Android" },
     image: "/projects/promo/nox-notes-promo.webp",
     screenshots: [
       { src: "/projects/nox-notes/screenshots/01-settings.jpg", alt: { es: "Ajustes de Nox Notes para elegir tema y textura de papel", en: "Nox Notes settings for choosing a theme and paper texture" }, caption: { es: "Temas y papel", en: "Themes and paper" } },
@@ -454,6 +454,7 @@ export const projects: Project[] = [
       en: ["Guest mode from first launch", "Notes, journals and tasks", "Themes, paper textures and device authentication"],
     },
     links: [
+      { label: { es: "App Store", en: "App Store" }, href: "https://apps.apple.com/app/nox-notes-aesthetic-journal/id6787923043" },
       { label: { es: "Google Play", en: "Google Play" }, href: "https://play.google.com/store/apps/details?id=com.fatcatgamestudio.noxnotes" },
       { label: { es: "Web de Nox Notes", en: "Nox Notes website" }, href: "https://noxnotes-landing.vercel.app/" },
     ],
