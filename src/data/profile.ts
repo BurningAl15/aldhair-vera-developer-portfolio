@@ -14,6 +14,18 @@ export const technologies = [
 
 export const experience = [
   {
+    role: { es: "Desarrollador full-stack web y móvil", en: "Full-Stack Web & Mobile Developer" },
+    company: "Lán Studio",
+    track: "web-mobile" as const,
+    focus: { es: "Estudio propio · productos web · apps publicadas", en: "Own studio · web products · published apps" },
+    stack: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Firebase", "Supabase", "React Native", "Flutter"],
+    period: { es: "Noviembre 2025 – Actualidad", en: "November 2025 – Present" },
+    points: {
+      es: ["Diseño, desarrollo y mantenimiento de las webs de SafeBite y Cozy Pomodoro con Next.js y TypeScript.", "Fast Task Manager: aplicación web de proyectos y tareas con Next.js, Firebase y Tailwind CSS, con demo pública.", "SafeBite y Nox Notes (React Native) y Cozy Pomodoro (Flutter), publicadas en App Store y Google Play.", "Backend de SafeBite con Supabase: autenticación, PostgreSQL y seguridad a nivel de fila."],
+      en: ["Design, build and maintain the SafeBite and Cozy Pomodoro websites with Next.js and TypeScript.", "Fast Task Manager: a project and task web app built with Next.js, Firebase and Tailwind CSS, with a public demo.", "SafeBite and Nox Notes (React Native) and Cozy Pomodoro (Flutter), published on the App Store and Google Play.", "SafeBite backend on Supabase: authentication, PostgreSQL and row-level security."],
+    },
+  },
+  {
     role: { es: "Desarrollador web freelance", en: "Freelance Web Developer" },
     company: "Freelance",
     track: "web-mobile" as const,
@@ -31,7 +43,7 @@ export const experience = [
     track: "games-xr" as const,
     focus: { es: "Videojuegos · Gameplay · Consultoría técnica", en: "Games · Gameplay · Technical consulting" },
     stack: ["Unity", "C#", "2D Physics", "Procedural Generation"],
-    period: { es: "Abril 2025 – Actualidad", en: "April 2025 – Present" },
+    period: { es: "Abril 2025 – Julio 2026", en: "April 2025 – July 2026" },
     points: {
       es: ["Consultoría técnica y desarrollo Unity para proyectos de PC y móvil.", "Implementación de sistemas de gameplay, física e input multiplataforma.", "Mejora de generación procedural, controles y telemetría; mentoría técnica."],
       en: ["Provided Unity development and technical consulting across PC and mobile projects.", "Implemented gameplay, physics and cross-platform input systems.", "Improved procedural generation, controls and telemetry, and mentored a junior developer."],
@@ -144,6 +156,18 @@ export const experience = [
     stack: ["Unity", "C#", "Mobile games", "Game development"],
     period: { es: "Abril 2018 – Febrero 2020", en: "April 2018 – February 2020" },
     points: { es: ["Desarrollo de juegos hypercasual y casual para clientes, además de prototipos.", "Implementación de experiencias de e-learning y juegos para móvil."], en: ["Built hypercasual and casual games for clients, along with prototypes.", "Implemented e-learning experiences and mobile games."] },
+  },
+  {
+    role: { es: "Desarrollador Unity senior · WebGL e integraciones backend", en: "Senior Unity Developer · WebGL & backend integrations" },
+    company: "TGA Entertainment LLC",
+    track: "web-mobile" as const,
+    focus: { es: "E-learning en navegador y móvil · CMS y APIs", en: "Browser and mobile e-learning · CMS and APIs" },
+    stack: ["WebGL", "Strapi", "REST API", "AWS", "Firebase", "Unity", "C#"],
+    period: { es: "Octubre 2023 – Diciembre 2025", en: "October 2023 – December 2025" },
+    points: {
+      es: ["Integración de productos de e-learning con Strapi CMS, APIs REST, AWS y Firebase.", "Caché, reintentos y contenido administrado desde el backend.", "Mejora de carga y rendimiento en navegador (WebGL) y móvil.", "Revisión de código, diagnóstico de regresiones y coordinación de entregas con un equipo distribuido."],
+      en: ["Integrated e-learning products with Strapi CMS, REST APIs, AWS and Firebase.", "Built caching, retries and backend-managed content flows.", "Improved loading and performance in the browser (WebGL) and on mobile.", "Reviewed code, triaged regressions and coordinated releases with a distributed team."],
+    },
   },
   {
     role: { es: "Docente de desarrollo web", en: "Web Development Teacher" },
