@@ -164,7 +164,7 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    slug: "image-prep",
+    slug: "aldhas-media-toolkit",
     kind: "desktop",
     name: "Aldha's Media Toolkit",
     category: { es: "Herramientas de escritorio · Electron", en: "Desktop media tools · Electron" },
@@ -179,8 +179,8 @@ export const projects: Project[] = [
       { src: "/projects/aldhas-media-toolkit/screenshots/base64-video-to-text.webp", width: 1800, height: 1200, alt: { es: "Herramienta local para convertir video a texto Base64", en: "Local tool for converting video to Base64 text" }, caption: { es: "Conversión de medios a Base64", en: "Media to Base64 conversion" } },
     ],
     summary: {
-      es: "Una app de escritorio local-first para preparar imágenes y trabajar con GIF, video, audio, Base64 y archivos protegidos. Antes se llamaba Image Prep.",
-      en: "A local-first desktop app for preparing images and working with GIFs, video, audio, Base64 and protected archives. Formerly called Image Prep.",
+      es: "Una app de escritorio local-first para preparar imágenes y trabajar con GIF, video, audio, Base64 y archivos protegidos.",
+      en: "A local-first desktop app for preparing images and working with GIFs, video, audio, Base64 and protected archives.",
     },
     challenge: {
       es: "Preparar recursos visuales y de audio suele repartir el trabajo entre varias herramientas. La app reúne conversiones por lotes y utilidades de medios en un mismo flujo local, sin subir los archivos del usuario.",

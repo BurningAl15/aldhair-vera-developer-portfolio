@@ -12,3 +12,15 @@
 [[edge_functions]]
   function = "locale"
   path = "/set-language/"
+
+[[redirects]]
+  from = "/proyectos/image-prep/*"
+  to = "/proyectos/aldhas-media-toolkit/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/projects/image-prep/*"
+  to = "/en/projects/aldhas-media-toolkit/"
+  status = 301
+  force = true
