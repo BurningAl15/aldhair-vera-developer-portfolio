@@ -1,0 +1,82 @@
+[
+  {
+    "id": "lan",
+    "title": "Full-Stack Web and Mobile Developer",
+    "company": "Self-employed (Lán Studio)",
+    "where": "Remote",
+    "start": "Dec 2024",
+    "end": "Present"
+  },
+  {
+    "id": "unbreakable",
+    "title": "Senior Unity Developer / Technical Consultant",
+    "company": "Unbreakable Group",
+    "where": "Remote, part-time",
+    "start": "Apr 2025",
+    "end": "Jul 2026"
+  },
+  {
+    "id": "tsc",
+    "title": "Senior Unity AR Developer",
+    "company": "TSC Innovations",
+    "where": "Remote, contract",
+    "start": "Dec 2025",
+    "end": "Aug 2026"
+  },
+  {
+    "id": "tga",
+    "title": "Senior Unity Developer",
+    "company": "TGA Entertainment LLC",
+    "where": "Remote",
+    "start": "Oct 2023",
+    "end": "Dec 2025"
+  },
+  {
+    "id": "onikom",
+    "title": "Unity XR Specialist",
+    "company": "Onikom LATAM",
+    "where": "Remote, contract",
+    "start": "Jan 2025",
+    "end": "Apr 2025"
+  },
+  {
+    "id": "phva",
+    "title": "Virtual Reality Software Engineer",
+    "company": "PHVA Perú S.A.C.",
+    "where": "Lima, Peru",
+    "start": "Feb 2020",
+    "end": "Jan 2022"
+  },
+  {
+    "id": "insomnia",
+    "title": "Co-founder, Gameplay Programmer and Game Designer",
+    "company": "Insomnia Art Studio",
+    "where": "Remote",
+    "start": "Jan 2019",
+    "end": "Jan 2024"
+  },
+  {
+    "id": "subterra",
+    "title": "Full-Stack and Unity Developer",
+    "company": "Subterra AI",
+    "where": "Remote",
+    "start": "May 2022",
+    "end": "Jun 2023"
+  },
+  {
+    "id": "globaltask",
+    "title": "React Developer",
+    "company": "GlobalTask",
+    "where": "Remote",
+    "start": "Feb 2022",
+    "end": "May 2022"
+  },
+  {
+    "id": "masuno",
+    "title": "Frontend Web Developer",
+    "company": "Mas Uno",
+    "where": "Remote",
+    "start": "Dec 2020",
+    "end": "Aug 2021"
+  }
+]
