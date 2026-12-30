@@ -255,3 +255,12 @@ h1,h2,h3,p{margin-top:0}
 @media(max-width:800px){.experience-tracks{grid-template-columns:1fr;gap:18px}.recommendations-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.pathway-nav{grid-template-columns:1fr;gap:8px;margin:22px 0 30px}.pathway-nav a{min-height:64px;padding:12px 14px}.pathway-section{margin-bottom:30px}.experience-track{padding:15px}.experience-track>h3{font-size:18px}.recommendations-grid{grid-template-columns:1fr}.games-profile-tech{align-items:flex-start;flex-direction:column}.games-profile-tech strong{text-align:left}.games-profile-link{width:100%}}
 :focus-visible{outline:3px solid var(--accent-readable);outline-offset:3px}
+
+@media (max-width: 560px) {
+  .tech-badge:not(:focus-visible):not(:hover)::after { content: none; }
+  .tech-badge:hover::after, .tech-badge:focus-visible::after {
+    position: fixed;
+    left: 50vw;
+    bottom: 16px;
+  }
+}

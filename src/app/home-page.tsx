@@ -151,7 +151,7 @@ const copy = {
     gamesTitle: "Juegos, VR y XR", gamesIntro: "Los casos completos están en mi portfolio especializado. Aquí muestro cómo encaja ese perfil con mi experiencia profesional.",
     pathWebMobile: "WEB + MOBILE", pathGamesXR: "GAMES + VR / XR",
     webMobilePathTitle: "Web y mobile", gamesXRPathTitle: "Juegos, VR y XR",
-    webMobilePathIntro: "Sitios y aplicaciones web, productos para iOS y Android, y herramientas de escritorio.", gamesXRPathIntro: "Los proyectos se mantienen en su sitio propio. Aquí quedan la experiencia, formación y recomendaciones de esta trayectoria.",
+    webMobilePathIntro: "Cozy Pomodoro está disponible en iOS, Android y macOS. También puedes explorar SafeBite y Nox Notes para móvil, mis proyectos web y mis herramientas de escritorio.", gamesXRPathIntro: "Explora los juegos de fracciones de Slothy en móvil, Mac y navegador, recorre los laberintos de Snuggle Sloths inclinando el teléfono o dirige una manada en Alpha Pack.",
     mobileProjectsTitle: "Aplicaciones móviles", webProjectsTitle: "Web y webapps", desktopProjectsTitle: "Apps de escritorio", gamesPortfolioLabel: "Mi portfolio de videojuegos y XR", visitGamesPortfolio: "Visitar portfolio de videojuegos y XR",
     landingProjectsTitle: "Landings", webAppsTitle: "Web apps y herramientas", miniAppsTitle: "Mini apps", browserGamesTitle: "Juegos web",
     gamesPortfolioTech: "Unity · C# · Godot · WebGL · VR / XR",
@@ -199,7 +199,7 @@ const copy = {
     gamesTitle: "Games, VR and XR", gamesIntro: "Full case studies live in my specialist portfolio. Here I show how that profile fits my professional experience.",
     pathWebMobile: "WEB + MOBILE", pathGamesXR: "GAMES + VR / XR",
     webMobilePathTitle: "Web and mobile", gamesXRPathTitle: "Games, VR and XR",
-    webMobilePathIntro: "Websites and web apps, products for iOS and Android, and desktop tools.", gamesXRPathIntro: "Game projects stay on their dedicated site. This profile brings together the related experience, education and recommendations.",
+    webMobilePathIntro: "Cozy Pomodoro is available on iOS, Android and macOS. Explore SafeBite and Nox Notes for mobile, my web projects and desktop tools.", gamesXRPathIntro: "Explore Slothy’s fraction games on mobile, Mac and the web, tilt your phone to navigate the mazes in Snuggle Sloths or lead a wolf pack in Alpha Pack.",
     mobileProjectsTitle: "Mobile apps", webProjectsTitle: "Websites and web apps", desktopProjectsTitle: "Desktop apps", gamesPortfolioLabel: "My games and XR portfolio", visitGamesPortfolio: "Visit games and XR portfolio",
     landingProjectsTitle: "Landing pages", webAppsTitle: "Web apps and tools", miniAppsTitle: "Mini apps", browserGamesTitle: "Browser games",
     gamesPortfolioTech: "Unity · C# · Godot · WebGL · VR / XR",
@@ -328,7 +328,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
             <div className="category-heading"><span className="pathway-kicker">02 / {t.pathGamesXR}</span><h3 id="games-xr-title">{t.gamesXRPathTitle}</h3><p>{t.gamesXRPathIntro}</p></div>
             <div className="games-profile-tech"><span>{t.gamesPortfolioLabel}</span><strong>{t.gamesPortfolioTech}</strong></div>
             {renderCards(gamesProjects)}
-            <a className="button button-primary games-profile-link" href="https://aldhairvera.netlify.app/" target="_blank" rel="noreferrer">{t.visitGamesPortfolio}<span aria-hidden="true">↗</span></a>
+            <a className="button button-primary games-profile-link" href={`https://aldhairvera.netlify.app/${locale}/projects`} target="_blank" rel="noreferrer">{t.visitGamesPortfolio}<span aria-hidden="true">↗</span></a>
           </section>
         </section>
 

@@ -49,7 +49,7 @@ export const projects: Project[] = [
     kind: "mobile",
     name: "Cozy Pomodoro",
     category: { es: "Productividad · Flutter", en: "Productivity · Flutter" },
-    status: { es: "iOS y Android · macOS en pruebas", en: "iOS & Android · macOS in testing" },
+    status: { es: "Disponible en iOS, Android y macOS", en: "Available on iOS, Android and macOS" },
     image: "/projects/promo/cozy-pomodoro-promo.webp",
     screenshots: [
       { src: "/projects/cozy-pomodoro/screenshots/01-achievements.jpg", alt: { es: "Progreso de logros y rachas en Cozy Pomodoro", en: "Achievement and streak progress in Cozy Pomodoro" }, caption: { es: "Logros y progreso", en: "Achievements and progress" } },
@@ -79,13 +79,13 @@ export const projects: Project[] = [
       es: "Diseño e implementación de producto con Flutter y Dart, además de integración de Firebase y compras multiplataforma.",
       en: "Product design and implementation with Flutter and Dart, plus Firebase and cross-platform purchase integrations.",
     },
-    stack: ["Flutter", "Dart", "Firebase", "RevenueCat", "iOS", "Android"],
+    stack: ["Flutter", "Dart", "Firebase", "RevenueCat", "iOS", "Android", "macOS"],
     highlights: {
       es: ["Temas visuales con ilustraciones y colores", "Audio ambiental coordinado con los ciclos de enfoque", "Live Activities en iOS y widgets para consultar el timer"],
       en: ["Illustrated and color-based visual themes", "Ambient audio coordinated with focus cycles", "iOS Live Activities and widgets for at-a-glance timer status"],
     },
     links: [
-      { label: { es: "App Store", en: "App Store" }, href: "https://apps.apple.com/es/app/cozy-pomodoro-timer-enfoque/id6759178972" },
+      { label: { es: "App Store", en: "App Store" }, href: "https://apps.apple.com/app/id6759178972" },
       { label: { es: "Google Play", en: "Google Play" }, href: "https://play.google.com/store/apps/details?id=com.fatcatgamestudio.cozypomodoro" },
       { label: { es: "Landing del producto", en: "Product website" }, href: "https://cozy-pomodoro-landing.vercel.app/" },
     ],
@@ -179,8 +179,8 @@ export const projects: Project[] = [
       { src: "/projects/aldhas-media-toolkit/screenshots/base64-video-to-text.webp", width: 1800, height: 1200, alt: { es: "Herramienta local para convertir video a texto Base64", en: "Local tool for converting video to Base64 text" }, caption: { es: "Conversión de medios a Base64", en: "Media to Base64 conversion" } },
     ],
     summary: {
-      es: "Una app de escritorio local-first para preparar imágenes y trabajar con GIF, video, audio, Base64 y archivos protegidos.",
-      en: "A local-first desktop app for preparing images and working with GIFs, video, audio, Base64 and protected archives.",
+      es: "App de escritorio de código abierto (AGPL-3.0-only) para preparar imágenes y trabajar con GIF, video, audio, Base64 y archivos protegidos.",
+      en: "An open-source desktop app (AGPL-3.0-only) for preparing images and working with GIFs, video, audio, Base64 and protected archives.",
     },
     challenge: {
       es: "Preparar recursos visuales y de audio suele repartir el trabajo entre varias herramientas. La app reúne conversiones por lotes y utilidades de medios en un mismo flujo local, sin subir los archivos del usuario.",
@@ -199,7 +199,10 @@ export const projects: Project[] = [
       es: ["Redimensiona, recorta, optimiza y quita fondos a imágenes por lotes; también crea GIF y convierte video y audio", "Extrae fotogramas y transcribe voz localmente; no incluye OCR", "Codifica o decodifica medios Base64 y crea archivos SecurePack con AES-256-GCM", "El video se exporta completo: todavía no permite recortar un segmento por inicio y fin"],
       en: ["Batch-resizes, crops, optimizes and removes image backgrounds; also creates GIFs and converts video and audio", "Extracts video frames and transcribes speech locally; OCR is not included", "Encodes or decodes Base64 media and creates SecurePack archives with AES-256-GCM", "Video exports the full source; trimming a start/end segment is not available yet"],
     },
-    links: [{ label: { es: "Landing del producto", en: "Product website" }, href: "https://burningal15.github.io/aldhas-media-toolkit/" }],
+    links: [
+      { label: { es: "Código en GitHub", en: "Source on GitHub" }, href: "https://github.com/BurningAl15/aldhas-media-toolkit" },
+      { label: { es: "Web del producto", en: "Product website" }, href: "https://burningal15.github.io/aldhas-media-toolkit/" },
+    ],
     featured: true,
   },
   {
@@ -394,6 +397,7 @@ export const projects: Project[] = [
       en: ["On-device OCR for ingredient labels", "Guest mode to try the scanner", "Synced scan history when using an account"],
     },
     links: [
+      { label: { es: "App Store", en: "App Store" }, href: "https://apps.apple.com/app/id6759540131" },
       { label: { es: "Google Play", en: "Google Play" }, href: "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SafeBite" },
       { label: { es: "Web de SafeBite", en: "SafeBite website" }, href: "https://safe-bite-landing.vercel.app/es" },
     ],
@@ -454,7 +458,7 @@ export const projects: Project[] = [
       en: ["Guest mode from first launch", "Notes, journals and tasks", "Themes, paper textures and device authentication"],
     },
     links: [
-      { label: { es: "App Store", en: "App Store" }, href: "https://apps.apple.com/app/nox-notes-aesthetic-journal/id6787923043" },
+      { label: { es: "App Store", en: "App Store" }, href: "https://apps.apple.com/app/id6787923043" },
       { label: { es: "Google Play", en: "Google Play" }, href: "https://play.google.com/store/apps/details?id=com.fatcatgamestudio.noxnotes" },
       { label: { es: "Web de Nox Notes", en: "Nox Notes website" }, href: "https://noxnotes-landing.vercel.app/" },
     ],
