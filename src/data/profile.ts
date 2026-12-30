@@ -1,5 +1,3 @@
-import { careerJob, careerPeriod } from "./career";
-
 export const specialties = [
   { es: "Desarrollo frontend con React y TypeScript", en: "Frontend development with React and TypeScript" },
   { es: "Aplicaciones móviles", en: "Mobile applications" },
@@ -16,60 +14,60 @@ export const technologies = [
 
 export const experience = [
   {
-    role: { es: "Desarrollador full-stack web y móvil", en: careerJob("lan").title },
-    company: careerJob("lan").company,
+    role: { es: "Desarrollador full-stack web y móvil", en: "Full-Stack Web & Mobile Developer" },
+    company: "Self-employed (Lán Studio)",
     track: "web-mobile" as const,
     focus: { es: "Estudio propio · productos web · apps publicadas", en: "Own studio · web products · published apps" },
     stack: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Firebase", "Supabase", "React Native", "Flutter"],
-    period: { es: careerPeriod("lan", "es"), en: careerPeriod("lan", "en") },
+    period: { es: "Diciembre 2024 – Actualidad", en: "December 2024 – Present" },
     points: {
       es: ["Diseño, desarrollo y mantenimiento de las webs de SafeBite y Cozy Pomodoro con Next.js y TypeScript.", "Fast Task Manager: aplicación web de proyectos y tareas con Next.js, Firebase y Tailwind CSS, con demo pública.", "SafeBite y Nox Notes (React Native) y Cozy Pomodoro (Flutter), publicadas en App Store y Google Play.", "Backend de SafeBite con Supabase: autenticación, PostgreSQL y seguridad a nivel de fila."],
       en: ["Design, build and maintain the SafeBite and Cozy Pomodoro websites with Next.js and TypeScript.", "Fast Task Manager: a project and task web app built with Next.js, Firebase and Tailwind CSS, with a public demo.", "SafeBite and Nox Notes (React Native) and Cozy Pomodoro (Flutter), published on the App Store and Google Play.", "SafeBite backend on Supabase: authentication, PostgreSQL and row-level security."],
     },
   },
   {
-    role: { es: "Desarrollador Unity senior / Consultor técnico", en: careerJob("unbreakable").title },
-    company: careerJob("unbreakable").company,
+    role: { es: "Desarrollador Unity senior / Consultor técnico", en: "Senior Unity Developer / Technical Consultant" },
+    company: "Unbreakable Group",
     track: "games-xr" as const,
     focus: { es: "Videojuegos · Gameplay · Consultoría técnica", en: "Games · Gameplay · Technical consulting" },
     stack: ["Unity", "C#", "2D Physics", "Procedural Generation"],
-    period: { es: careerPeriod("unbreakable", "es"), en: careerPeriod("unbreakable", "en") },
+    period: { es: "Abril 2025 – Julio 2026", en: "April 2025 – July 2026" },
     points: {
       es: ["Consultoría técnica y desarrollo Unity para proyectos de PC y móvil.", "Implementación de sistemas de gameplay, física e input multiplataforma.", "Mejora de generación procedural, controles y telemetría; mentoría técnica."],
       en: ["Provided Unity development and technical consulting across PC and mobile projects.", "Implemented gameplay, physics and cross-platform input systems.", "Improved procedural generation, controls and telemetry, and mentored a junior developer."],
     },
   },
   {
-    role: { es: "Desarrollador Unity AR senior", en: careerJob("tsc").title },
-    company: careerJob("tsc").company,
+    role: { es: "Desarrollador Unity AR senior", en: "Senior Unity AR Developer" },
+    company: "TSC Innovations",
     track: "games-xr" as const,
     focus: { es: "Realidad aumentada · control de calidad industrial", en: "Augmented reality · industrial quality control" },
     stack: ["Unity 6", "ARFoundation", "VisionLib", "OpenCV", "Firebase", "Android", "iOS"],
-    period: { es: careerPeriod("tsc", "es"), en: careerPeriod("tsc", "en") },
+    period: { es: "Diciembre 2025 – Agosto 2026", en: "December 2025 – August 2026" },
     points: {
       es: ["Estabilización de aplicaciones AR legacy de control de calidad industrial, con scripts monolíticos de más de 8,000 líneas.", "Alineación de la base iOS (VisionLib) y Android (OpenCV), además de generar builds para ambas plataformas.", "Mejora de la alineación espacial con gestos táctiles y preparación de carga de modelos por QR con soporte offline."],
       en: ["Stabilized legacy AR apps for industrial quality control, including monolithic scripts over 8,000 lines long.", "Aligned the iOS (VisionLib) and Android (OpenCV) codebases, and produced builds for both platforms.", "Improved spatial alignment with touch gestures and enabled QR-based model loading with offline support."],
     },
   },
   {
-    role: { es: "Desarrollador Unity semi-senior a senior", en: careerJob("tga").title },
-    company: careerJob("tga").company,
+    role: { es: "Desarrollador Unity semi-senior a senior", en: "Semi-Senior to Senior Unity Developer" },
+    company: "TGA Entertainment LLC",
     track: "games-xr" as const,
     focus: { es: "E-learning · juegos multiplataforma", en: "E-learning · cross-platform games" },
     stack: ["Unity", "C#", "Addressables", "ScriptableObjects", "Strapi", "WebGL", "Android", "iOS"],
-    period: { es: careerPeriod("tga", "es"), en: careerPeriod("tga", "en") },
+    period: { es: "Octubre 2023 – Diciembre 2025", en: "October 2023 – December 2025" },
     points: {
       es: ["Mantenimiento de sistemas de juego y flujos narrativos interactivos.", "Estabilización de frameworks, contenido y referencias entre escenas.", "Optimización de carga y rendimiento para WebGL y móvil; desarrollo de herramientas internas.", "Apoyo en la coordinación técnica: priorización, revisiones de código y desbloqueo del equipo.", "Integración con backend Strapi y mejora de interfaces responsivas."],
       en: ["Maintained gameplay systems and interactive narrative flows.", "Stabilized frameworks, content and scene references.", "Optimized loading and performance for WebGL and mobile, and built internal tools.", "Helped coordinate technical work through prioritization, code reviews and unblocking teammates.", "Integrated with a Strapi backend and improved responsive interfaces."],
     },
   },
   {
-    role: { es: "Especialista Unity XR", en: careerJob("onikom").title },
-    company: careerJob("onikom").company,
+    role: { es: "Especialista Unity XR", en: "Unity XR Specialist" },
+    company: "Onikom / Mercedes-Benz",
     track: "games-xr" as const,
     focus: { es: "Realidad mixta · Meta Quest 3", en: "Mixed reality · Meta Quest 3" },
     stack: ["Unity 6", "Meta XR SDK", "XR Interaction Toolkit", "Gemini STT/TTS"],
-    period: { es: careerPeriod("onikom", "es"), en: careerPeriod("onikom", "en") },
+    period: { es: "Enero 2025 – Abril 2025", en: "January 2025 – April 2025" },
     points: {
       es: ["Desarrollo de una experiencia de showroom de realidad mixta.", "Implementación de passthrough e interacción con manos y controles.", "Integración de paneles de interfaz y flujo de voz con reconocimiento y síntesis."],
       en: ["Built a mixed-reality showroom experience.", "Implemented passthrough and hand/controller interaction.", "Integrated floating UI panels and voice recognition/synthesis flows."],
@@ -121,21 +119,21 @@ export const experience = [
     points: { es: ["Enseñanza de fundamentos de diseño de juegos, programación en C# y Unity.", "Creación de Fox’s Tale como proyecto de enseñanza y guía a estudiantes en sus propios juegos."], en: ["Taught game design, C# and Unity fundamentals.", "Created Fox’s Tale as a teaching project and guided students through their own games."] },
   },
   {
-    role: { es: "Ingeniero de software de realidad virtual", en: careerJob("phva").title },
-    company: careerJob("phva").company,
+    role: { es: "Ingeniero de software de realidad virtual", en: "Virtual Reality Software Engineer" },
+    company: "PHVA PERU S.A.C.",
     track: "games-xr" as const,
     focus: { es: "Simuladores de capacitación · HTC Vive Pro y WebGL", en: "Training simulators · HTC Vive Pro and WebGL" },
     stack: ["Unity", "C#", "HTC Vive Pro", "VR", "WebGL"],
-    period: { es: careerPeriod("phva", "es"), en: careerPeriod("phva", "en") },
+    period: { es: "Febrero 2020 – Enero 2022", en: "February 2020 – January 2022" },
     points: { es: ["Desarrollo de simuladores de seguridad laboral y conducción en VR.", "Implementación de interacción, física y lógica de escenarios para HTC Vive Pro.", "Adaptación de algunos simuladores a WebGL para revisión en escritorio."], en: ["Developed VR safety and driving training simulators.", "Implemented interaction, physics and scenario logic for HTC Vive Pro.", "Adapted several simulators to WebGL for desktop review."] },
   },
   {
-    role: { es: "Programador de gameplay y diseñador de juegos", en: careerJob("insomnia").title },
-    company: careerJob("insomnia").company,
+    role: { es: "Programador de gameplay y diseñador de juegos", en: "Gameplay Programmer and Game Designer" },
+    company: "Insomnia Art Studio",
     track: "games-xr" as const,
     focus: { es: "Juegos educativos y móviles · cofundador", en: "Educational and mobile games · co-founder" },
     stack: ["Unity", "C#", "Mobile games", "Game design"],
-    period: { es: careerPeriod("insomnia", "es"), en: careerPeriod("insomnia", "en") },
+    period: { es: "Enero 2019 – Enero 2024", en: "January 2019 – January 2024" },
     points: { es: ["Cofundación de un pequeño estudio y responsabilidad principal de gameplay y diseño.", "Creación de sistemas reutilizables para minijuegos educativos de Slothy.", "Desarrollo de juegos móviles y participación en títulos que superaron 10 mil descargas en Android."], en: ["Co-founded a small studio and led gameplay programming and game design.", "Created reusable systems for Slothy educational mini-games.", "Developed mobile games, including titles that surpassed 10,000 Android downloads."] },
   },
   {
@@ -148,12 +146,12 @@ export const experience = [
     points: { es: ["Desarrollo de juegos hypercasual y casual para clientes, además de prototipos.", "Implementación de experiencias de e-learning y juegos para móvil."], en: ["Built hypercasual and casual games for clients, along with prototypes.", "Implemented e-learning experiences and mobile games."] },
   },
   {
-    role: { es: "Desarrollador Unity senior · WebGL e integraciones backend", en: careerJob("tga").title },
-    company: careerJob("tga").company,
+    role: { es: "Desarrollador Unity senior · WebGL e integraciones backend", en: "Senior Unity Developer · WebGL & backend integrations" },
+    company: "TGA Entertainment LLC",
     track: "web-mobile" as const,
     focus: { es: "E-learning en navegador y móvil · CMS y APIs", en: "Browser and mobile e-learning · CMS and APIs" },
     stack: ["WebGL", "Strapi", "REST API", "AWS", "Firebase", "Unity", "C#"],
-    period: { es: careerPeriod("tga", "es"), en: careerPeriod("tga", "en") },
+    period: { es: "Octubre 2023 – Diciembre 2025", en: "October 2023 – December 2025" },
     points: {
       es: ["Integración de productos de e-learning con Strapi CMS, APIs REST, AWS y Firebase.", "Caché, reintentos y contenido administrado desde el backend.", "Mejora de carga y rendimiento en navegador (WebGL) y móvil.", "Revisión de código, diagnóstico de regresiones y coordinación de entregas con un equipo distribuido."],
       en: ["Integrated e-learning products with Strapi CMS, REST APIs, AWS and Firebase.", "Built caching, retries and backend-managed content flows.", "Improved loading and performance in the browser (WebGL) and on mobile.", "Reviewed code, triaged regressions and coordinated releases with a distributed team."],
@@ -180,12 +178,12 @@ export const experience = [
     },
   },
   {
-    role: { es: "Desarrollador Full Stack (MERN)", en: careerJob("subterra").title },
-    company: careerJob("subterra").company,
+    role: { es: "Desarrollador Full Stack (MERN)", en: "Full-Stack Developer (MERN)" },
+    company: "Subterra AI",
     track: "web-mobile" as const,
     focus: { es: "Dashboards · integraciones cloud · producto de datos", en: "Dashboards · cloud integrations · data products" },
     stack: ["React", "TypeScript", "GraphQL", "Redux", "Node.js", "Java", "AWS", "Jest"],
-    period: { es: careerPeriod("subterra", "es"), en: careerPeriod("subterra", "en") },
+    period: { es: "Mayo 2022 – Junio 2023", en: "May 2022 – June 2023" },
     points: {
       es: [
         "Desarrollo y mantenimiento de vistas React e integraciones con AWS: Lambda, S3, DynamoDB y AuroraDB.",
@@ -204,12 +202,12 @@ export const experience = [
     },
   },
   {
-    role: { es: "Desarrollador Frontend React", en: careerJob("globaltask").title },
-    company: careerJob("globaltask").company,
+    role: { es: "Desarrollador Frontend React", en: "React Front-End Developer" },
+    company: "GlobalTask",
     track: "web-mobile" as const,
     focus: { es: "Dashboards y landing pages · equipo de producto", en: "Dashboards and landing pages · product team" },
     stack: ["React", "Material UI", "JavaScript"],
-    period: { es: careerPeriod("globaltask", "es"), en: careerPeriod("globaltask", "en") },
+    period: { es: "Febrero 2022 – Mayo 2022", en: "February 2022 – May 2022" },
     points: {
       es: [
         "Desarrollo de funcionalidades React para aplicaciones de dashboard y landing pages.",
@@ -244,12 +242,12 @@ export const experience = [
     },
   },
   {
-    role: { es: "Desarrollador Frontend", en: careerJob("masuno").title },
-    company: careerJob("masuno").company,
+    role: { es: "Desarrollador Frontend", en: "Front-End Developer" },
+    company: "MASuno",
     track: "web-mobile" as const,
     focus: { es: "E-commerce y streaming · interfaces web", en: "E-commerce and streaming · web interfaces" },
     stack: ["Laravel Blade", "Sass", "jQuery"],
-    period: { es: careerPeriod("masuno", "es"), en: careerPeriod("masuno", "en") },
+    period: { es: "Diciembre 2020 – Agosto 2021", en: "December 2020 – August 2021" },
     points: {
       es: [
         "Desarrollo de interfaces para comercio electrónico y streaming de video (Orbem App) con Laravel Blade, Sass y jQuery.",
